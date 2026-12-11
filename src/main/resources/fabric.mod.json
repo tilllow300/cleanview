@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanview",
+  "version": "${version}",
+  "name": "CleanView",
+  "description": "Cleaner Look fürs PvP: viele Einstellungen, Menü mit der Taste M.",
+  "authors": ["du"],
+  "environment": "client",
+  "entrypoints": { "client": ["de.cleanview.CleanView"] },
+  "mixins": ["cleanview.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
